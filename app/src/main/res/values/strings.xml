@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Identity -->
+    <string name="app_name">TrănViệt</string>
+    <string name="app_tagline">Quản Lý Nuôi Trăn Toàn Diện</string>
+    <string name="app_version_label">Phiên bản %1$s</string>
+
+    <!-- Common Actions & States -->
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_delete">Xóa</string>
+    <string name="action_edit">Sửa</string>
+    <string name="action_add">Thêm mới</string>
+    <string name="action_undo">Hoàn tác</string>
+    <string name="action_retry">Thử lại</string>
+    <string name="action_back">Quay lại</string>
+    <string name="action_skip">Bỏ qua</string>
+    <string name="action_next">Tiếp tục</string>
+    <string name="action_start">Bắt đầu</string>
+    <string name="action_confirm">Xác nhận</string>
+    <string name="action_close">Đóng</string>
+    <string name="action_share_report">Xuất báo cáo</string>
+    <string name="action_view_all">Xem tất cả</string>
+    <string name="action_filter_all">Tất cả</string>
+    <string name="action_sort">Sắp xếp</string>
+    <string name="action_history">Nhật ký</string>
+
+    <!-- Dialogs & Messages -->
+    <string name="dialog_delete_title">Xác nhận xóa</string>
+    <string name="dialog_delete_message">Xác nhận xóa? Không thể hoàn tác.</string>
+    <string name="dialog_discard_title">Bỏ thay đổi?</string>
+    <string name="dialog_discard_message">Dữ liệu bạn đang nhập chưa được lưu. Bạn có chắc muốn rời đi?</string>
+    <string name="dialog_discard_confirm">Bỏ thay đổi</string>
+    <string name="snackbar_deleted_undo">Đã xóa. Hoàn tác?</string>
+    <string name="snackbar_saved_success">Đã lưu thành công</string>
+    <string name="snackbar_restored">Đã khôi phục bản ghi</string>
+    <string name="error_generic">Đã xảy ra lỗi. Vui lòng thử lại.</string>
+    <string name="error_load_failed">Không thể tải dữ liệu</string>
+    <string name="loading_data">Đang tải dữ liệu…</string>
+
+    <!-- Validation -->
+    <string name="val_required">Trường này không được để trống</string>
+    <string name="val_number_invalid">Vui lòng nhập số hợp lệ</string>
+    <string name="val_number_negative">Giá trị không được nhỏ hơn 0</string>
+    <string name="val_number_positive">Giá trị phải lớn hơn 0</string>
+    <string name="val_future_date">Không được chọn ngày trong tương lai</string>
+    <string name="val_fertile_exceeds_total">Số trứng thụ tinh không được lớn hơn tổng số trứng</string>
+    <string name="val_hatched_exceeds_fertile">Số con nở không được lớn hơn trứng thụ tinh</string>
+    <string name="val_temp_range">Nhiệt độ chuồng phải từ 15°C đến 45°C</string>
+    <string name="val_humidity_range">Độ ẩm phải từ 20% đến 100%</string>
+    <string name="val_weight_drop_warning">Cảnh báo: Trọng lượng hiện tại nhỏ hơn trọng lượng nhập ban đầu</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Tổng quan</string>
+    <string name="nav_pythons">Đàn trăn</string>
+    <string name="nav_schedule">Lịch</string>
+    <string name="nav_operations">Kho &amp; Thu chi</string>
+    <string name="nav_statistics">Thống kê</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Quản lý đàn trăn 8 chi khoa học</string>
+    <string name="onboarding_desc_1">Ghi chép chi tiết từng cá thể thuộc 8 chi họ Trăn: Python, Morelia, Antaresia, Apodora, Aspidites, Bothrochilus, Leiopython, Liasis. Theo dõi dài, nặng, lột xác rõ ràng.</string>
+    <string name="onboarding_title_2">Kiểm soát chuồng trại &amp; an toàn sinh học</string>
+    <string name="onboarding_desc_2">Theo dõi nhiệt độ, độ ẩm, chốt khóa an toàn 2 lớp cho trăn kích thước lớn (trăn gấm, trăn bụi) và quản lý lịch phối giống, ấp trứng chính xác.</string>
+    <string name="onboarding_title_3">Kho mồi, sổ thu chi &amp; 100% ngoại tuyến</string>
+    <string name="onboarding_desc_3">Quản lý nhập xuất mồi, tính lãi lỗ theo tháng, biểu đồ trực quan và sao lưu JSON ngay trên máy mà không cần Internet.</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Chào buổi sáng, chủ trại!</string>
+    <string name="greeting_afternoon">Chào buổi chiều, chủ trại!</string>
+    <string name="greeting_evening">Chào buổi tối, chủ trại!</string>
+    <string name="home_subtitle">Tình hình trang trại trăn hôm nay</string>
+    <string name="home_quick_actions">Thao tác nhanh</string>
+    <string name="home_today_tasks">Việc cần làm hôm nay</string>
+    <string name="home_no_tasks_today">Hôm nay không còn việc quá hạn hoặc đến hạn.</string>
+    <string name="home_alert_title">Cảnh báo cần xử lý ngay</string>
+    <string name="home_alert_due_soon">%1$d lịch chăm sóc đến hạn trong 3 ngày tới</string>
+    <string name="home_alert_low_stock">%1$d mặt hàng kho mồi/vật tư sắp hết</string>
+    <string name="home_alert_large_python">%1$d cá thể dài ≥ 3m cần kiểm tra chốt khóa lực siết</string>
+    <string name="home_chart_title">Hoạt động chăm sóc 7 ngày qua</string>
+    <string name="home_modules_title">Phân hệ trang trại</string>
+    <string name="home_card_pythons">Đàn trăn</string>
+    <string name="home_card_enclosures">Chuồng nuôi</string>
+    <string name="home_card_breeding">Ổ trứng &amp; Ấp</string>
+    <string name="home_card_low_stock">Kho sắp hết</string>
+    <string name="home_card_encyclopedia">Cẩm nang 8 chi &amp; An toàn</string>
+    <string name="home_card_encyclopedia_sub">Tra cứu 8 chi họ Trăn, Titanoboa &amp; ứng phó thiên tai</string>
+    <string name="home_quick_add_python">Thêm trăn</string>
+    <string name="home_quick_add_enclosure">Chuồng mới</string>
+    <string name="home_quick_add_breeding">Ổ trứng</string>
+    <string name="home_quick_add_finance">Thu - Chi</string>
+    <string name="home_quick_add_schedule">Lịch chăm</string>
+
+    <!-- Python Module -->
+    <string name="python_list_title">Quản Lý Đàn Trăn</string>
+    <string name="python_detail_title">Hồ Sơ Cá Thể Trăn</string>
+    <string name="python_form_add_title">Thêm Cá Thể Trăn</string>
+    <string name="python_form_edit_title">Cập Nhật Cá Thể Trăn</string>
+    <string name="python_history_title">Nhật Ký Sinh Trưởng</string>
+    <string name="python_search_hint">Tìm theo tên, mã số, loài trăn…</string>
+    <string name="python_empty_title">Chưa có cá thể trăn nào</string>
+    <string name="python_empty_sub">Nhấn nút + để bắt đầu lập hồ sơ cho đàn trăn của bạn.</string>
+    <string name="python_empty_search">Không tìm thấy cá thể phù hợp với từ khóa.</string>
+    <string name="python_field_code">Mã cá thể (vd: TG-01)</string>
+    <string name="python_field_name">Tên cá thể *</string>
+    <string name="python_field_genus">Chi khoa học (8 chi họ Trăn) *</string>
+    <string name="python_field_species">Tên loài (vd: Trăn gấm, Trăn đất) *</string>
+    <string name="python_field_gender">Giới tính</string>
+    <string name="python_field_birth_date">Ngày nở / Ngày nhập đàn</string>
+    <string name="python_field_initial_weight">Trọng lượng nhập (kg) *</string>
+    <string name="python_field_current_weight">Trọng lượng hiện tại (kg) *</string>
+    <string name="python_field_length">Chiều dài hiện tại (mét) *</string>
+    <string name="python_field_status">Trạng thái sức khỏe</string>
+    <string name="python_field_enclosure">Chuồng đang nuôi</string>
+    <string name="python_field_notes">Ghi chú đặc điểm / tập tính</string>
+    <string name="python_no_enclosure">Chưa gán chuồng</string>
+    <string name="python_age_label">Tuổi ước tính</string>
+    <string name="python_last_fed_label">Lần cho ăn gần nhất</string>
+    <string name="python_last_shed_label">Lần lột xác gần nhất</string>
+    <string name="python_safety_banner">Cảnh báo an toàn lực siết: Cá thể dài %1$.1f m. Luôn thao tác tối thiểu 2 người và kiểm tra chốt khóa kép trước khi mở chuồng.</string>
+    <string name="python_log_add">Thêm nhật ký</string>
+    <string name="python_log_type">Loại hoạt động</string>
+    <string name="python_log_prey">Mô tả mồi / Chi tiết</string>
+    <string name="python_log_weight">Cân nặng ghi nhận (kg)</string>
+    <string name="python_log_length">Chiều dài ghi nhận (m)</string>
+    <string name="python_log_empty">Chưa có nhật ký hoạt động nào cho cá thể này.</string>
+    <string name="python_growth_chart">Biểu đồ tăng trưởng cân nặng (kg)</string>
+
+    <!-- Sort Options -->
+    <string name="sort_name_asc">Tên A → Z</string>
+    <string name="sort_newest">Mới nhất</string>
+    <string name="sort_weight_desc">Nặng nhất</string>
+    <string name="sort_status">Theo trạng thái</string>
+
+    <!-- Enclosure Module -->
+    <string name="enclosure_list_title">Quản Lý Chuồng Nuôi</string>
+    <string name="enclosure_detail_title">Chi Tiết Chuồng Nuôi</string>
+    <string name="enclosure_form_add_title">Thêm Chuồng Mới</string>
+    <string name="enclosure_form_edit_title">Cập Nhật Chuồng</string>
+    <string name="enclosure_history_title">Lịch Sử Vệ Sinh &amp; Kiểm Tra</string>
+    <string name="enclosure_search_hint">Tìm theo mã hoặc tên chuồng…</string>
+    <string name="enclosure_empty_title">Chưa có chuồng nuôi nào</string>
+    <string name="enclosure_empty_sub">Nhấn + để tạo danh mục chuồng nuôi và theo dõi nhiệt-ẩm, chốt khóa.</string>
+    <string name="enclosure_field_code">Mã chuồng (vd: C-01) *</string>
+    <string name="enclosure_field_name">Tên chuồng *</string>
+    <string name="enclosure_field_size">Kích thước (vd: 2m × 1m × 1m)</string>
+    <string name="enclosure_field_temp">Nhiệt độ (°C) *</string>
+    <string name="enclosure_field_humidity">Độ ẩm (%) *</string>
+    <string name="enclosure_field_lock">Loại chốt khóa an toàn</string>
+    <string name="enclosure_field_verified">Đã kiểm tra chống thoát an toàn</string>
+    <string name="enclosure_verified_yes">Đã xác nhận</string>
+    <string name="enclosure_verified_no">Chưa kiểm tra</string>
+    <string name="enclosure_field_status">Trạng thái chuồng</string>
+    <string name="enclosure_residents">Cá thể đang ở trong chuồng</string>
+    <string name="enclosure_no_residents">Hiện chưa có cá thể nào trong chuồng này.</string>
+    <string name="enclosure_log_add">Ghi nhận kiểm tra</string>
+    <string name="enclosure_log_empty">Chưa có lịch sử vệ sinh hay kiểm tra chuồng.</string>
+
+    <!-- Breeding Module -->
+    <string name="breeding_list_title">Sinh Sản &amp; Ấp Trứng</string>
+    <string name="breeding_detail_title">Chi Tiết Ổ Trứng</string>
+    <string name="breeding_form_add_title">Thêm Ổ Trứng / Phối Giống</string>
+    <string name="breeding_form_edit_title">Cập Nhật Ổ Trứng</string>
+    <string name="breeding_history_title">Nhật Ký Ấp Trứng</string>
+    <string name="breeding_search_hint">Tìm theo mã ổ, trăn bố/mẹ…</string>
+    <string name="breeding_empty_title">Chưa có ổ trứng nào</string>
+    <string name="breeding_empty_sub">Nhấn + để theo dõi phối giống, số trứng thụ tinh và ngày nở dự kiến.</string>
+    <string name="breeding_field_code">Mã ổ (vd: OT-2026-01) *</string>
+    <string name="breeding_field_male">Trăn đực (Bố) *</string>
+    <string name="breeding_field_female">Trăn cái (Mẹ) *</string>
+    <string name="breeding_field_mating_date">Ngày phối giống</string>
+    <string name="breeding_field_lay_date">Ngày đẻ trứng</string>
+    <string name="breeding_field_total_eggs">Tổng số trứng *</string>
+    <string name="breeding_field_fertile_eggs">Số trứng thụ tinh *</string>
+    <string name="breeding_field_hatched">Số trăn con đã nở</string>
+    <string name="breeding_field_temp">Nhiệt độ lò ấp (°C) *</string>
+    <string name="breeding_field_status">Trạng thái ấp</string>
+    <string name="breeding_hatch_rate">Tỷ lệ nở</string>
+    <string name="breeding_expected_hatch">Dự kiến nở (≈ 60 ngày)</string>
+    <string name="breeding_log_add">Thêm nhật ký ấp</string>
+    <string name="breeding_log_empty">Chưa có bản ghi theo dõi quá trình ấp trứng.</string>
+
+    <!-- Encyclopedia & Safety -->
+    <string name="encyclopedia_title">Cẩm Nang 8 Chi Trăn &amp; An Toàn</string>
+    <string name="encyclopedia_genera_tab">8 Chi Họ Trăn</string>
+    <string name="encyclopedia_records_tab">Kỷ Lục &amp; An Toàn</string>
+    <string name="encyclopedia_max_len">Chiều dài tối đa: %1$s</string>
+    <string name="encyclopedia_habitat">Môi trường sống: %1$s</string>
+    <string name="encyclopedia_species">Loài tiêu biểu: %1$s</string>
+    <string name="encyclopedia_safety_header">Cảnh Báo Sinh Học &amp; Ứng Phó Thiên Tai</string>
+    <string name="encyclopedia_safety_constrictor">Các loài trăn KHÔNG có nọc độc, nhưng sở hữu kích thước khổng lồ và lực siết cực mạnh đủ gây nguy hiểm tính mạng cho người trưởng thành. Trăn săn mồi bằng cách siết chặt quanh con mồi, làm ngừng tuần hoàn và nghiền ép trước khi nuốt chửng.</string>
+    <string name="encyclopedia_safety_disaster">Sau các đợt nắng nóng kéo dài, cháy rừng hoặc ngập lụt, trăn tự nhiên có thể di chuyển vào khu dân cư để tìm thức ăn hoặc nơi khô ráo. TUYỆT ĐỐI không tự ý tiếp cận, kích động hay cố gắng bắt trăn lớn một mình — hãy giữ khoảng cách an toàn và liên hệ cơ quan kiểm lâm hoặc đội cứu hộ động vật chuyên nghiệp.</string>
+    <string name="encyclopedia_records_title">Những Cá Thể Khổng Lồ Trong Tự Nhiên &amp; Tiền Sử</string>
+    <string name="encyclopedia_record_retic">Trăn gấm (Python / Malayopython reticulatus): Loài trăn dài nhất thế giới còn tồn tại, ghi nhận dài tới ~10 mét (một số nguồn báo cáo cá thể tới 15 mét).</string>
+    <string name="encyclopedia_record_scrub">Trăn bụi (Morelia / Simalia amethistina — Scrub Python): Loài không có nọc độc có thể vượt quá 8,5 mét, thuộc nhóm trăn lớn nhất thế giới.</string>
+    <string name="encyclopedia_record_titanoboa">Titanoboa (đã tuyệt chủng): Loài rắn/trăn khổng lồ tiền sử được phát hiện qua hóa thạch, ước tính dài hơn 14 mét và nặng khoảng 1,1 tấn.</string>
+
+    <!-- Inventory Module -->
+    <string name="inventory_title">Kho Mồi &amp; Vật Tư</string>
+    <string name="inventory_search_hint">Tìm mồi, thuốc, thiết bị…</string>
+    <string name="inventory_empty_title">Kho vật tư đang trống</string>
+    <string name="inventory_empty_sub">Nhấn + để thêm mồi (chuột, gà, thỏ), thuốc sát trùng hoặc thiết bị sưởi.</string>
+    <string name="inventory_low_banner">Cảnh báo: Có %1$d mặt hàng dưới ngưỡng tồn kho tối thiểu!</string>
+    <string name="inventory_add_item">Thêm vật tư mới</string>
+    <string name="inventory_edit_item">Cập nhật vật tư</string>
+    <string name="inventory_current_stock">Tồn hiện tại: %1$s %2$s</string>
+    <string name="inventory_badge_low">Sắp hết</string>
+    <string name="inventory_badge_ok">Đủ</string>
+    <string name="inventory_stock_in">Nhập kho</string>
+    <string name="inventory_stock_out">Xuất kho</string>
+    <string name="inventory_field_name">Tên vật tư / Mồi *</string>
+    <string name="inventory_field_category">Phân loại</string>
+    <string name="inventory_field_unit">Đơn vị tính (con, kg, chai…)</string>
+    <string name="inventory_field_qty">Số lượng tồn *</string>
+    <string name="inventory_field_threshold">Ngưỡng cảnh báo thấp *</string>
+    <string name="inventory_field_price">Đơn giá (VNĐ)</string>
+    <string name="inventory_tx_qty">Số lượng giao dịch *</string>
+    <string name="inventory_tx_history">Lịch sử nhập / xuất kho</string>
+    <string name="inventory_error_insufficient">Số lượng xuất vượt quá tồn kho hiện có</string>
+
+    <!-- Finance Module -->
+    <string name="finance_title">Sổ Thu – Chi</string>
+    <string name="finance_income">Tổng Thu</string>
+    <string name="finance_expense">Tổng Chi</string>
+    <string name="finance_profit">Lãi / Lỗ</string>
+    <string name="finance_add_title">Ghi Sổ Thu – Chi</string>
+    <string name="finance_edit_title">Sửa Giao Dịch Thu – Chi</string>
+    <string name="finance_month_label">Tháng %1$d / %2$d</string>
+    <string name="finance_type_income">Thu</string>
+    <string name="finance_type_expense">Chi</string>
+    <string name="finance_field_title">Nội dung giao dịch *</string>
+    <string name="finance_field_type">Loại giao dịch</string>
+    <string name="finance_field_amount">Số tiền (VNĐ) *</string>
+    <string name="finance_field_category">Danh mục</string>
+    <string name="finance_field_date">Ngày giao dịch</string>
+    <string name="finance_empty_title">Chưa có giao dịch thu chi</string>
+    <string name="finance_empty_sub">Nhấn + để ghi nhận chi phí mua mồi, điện sưởi hoặc doanh thu bán trăn.</string>
+    <string name="finance_chart_title">Thu – Chi theo tháng trong năm (triệu đ)</string>
+    <string name="tab_inventory">Kho vật tư</string>
+    <string name="tab_finance">Sổ thu – chi</string>
+
+    <!-- Schedule Module -->
+    <string name="schedule_title">Lịch Chăm Sóc</string>
+    <string name="schedule_empty_title">Chưa có lịch chăm sóc</string>
+    <string name="schedule_empty_sub">Nhấn + để lên lịch cho ăn, vệ sinh chuồng, kiểm tra lột xác hoặc chốt khóa.</string>
+    <string name="schedule_add_title">Thêm Lịch Chăm Sóc</string>
+    <string name="schedule_edit_title">Cập Nhật Lịch Chăm Sóc</string>
+    <string name="schedule_default_target">Toàn trại</string>
+    <string name="schedule_field_title">Tên công việc *</string>
+    <string name="schedule_field_type">Loại công việc</string>
+    <string name="schedule_field_target">Đối tượng (Cá thể / Chuồng)</string>
+    <string name="schedule_field_date">Ngày thực hiện</string>
+    <string name="schedule_filter_pending">Chưa xong</string>
+    <string name="schedule_filter_done">Đã hoàn thành</string>
+    <string name="schedule_overdue">Quá hạn</string>
+    <string name="schedule_today">Hôm nay</string>
+    <string name="schedule_upcoming">Sắp tới</string>
+    <string name="schedule_completed">Hoàn tất</string>
+
+    <!-- Statistics Module -->
+    <string name="stats_title">Thống Kê Tổng Hợp</string>
+    <string name="stats_period_week">Tuần này</string>
+    <string name="stats_period_month">Tháng này</string>
+    <string name="stats_period_quarter">Quý này</string>
+    <string name="stats_period_year">Năm nay</string>
+    <string name="stats_bar_title">Số lượng cá thể &amp; nhật ký theo tháng</string>
+    <string name="stats_line_title">Xu hướng tổng trọng lượng đàn (kg)</string>
+    <string name="stats_donut_title">Phân bổ đàn theo 8 chi họ Trăn</string>
+    <string name="stats_total_weight">Tổng trọng lượng đàn</string>
+    <string name="stats_avg_length">Chiều dài trung bình</string>
+    <string name="stats_empty_chart">Thêm dữ liệu đàn trăn hoặc nhật ký để xem biểu đồ trực quan.</string>
+    <string name="stats_report_subject">Báo cáo trang trại TrănViệt</string>
+
+    <!-- Global Search -->
+    <string name="global_search_title">Tìm Kiếm Toàn Ứng Dụng</string>
+    <string name="global_search_hint">Nhập tên trăn, chuồng, ổ trứng, vật tư, lịch…</string>
+    <string name="global_search_empty">Nhập từ khóa để tìm nhanh trên toàn bộ dữ liệu trang trại.</string>
+    <string name="global_search_no_results">Không tìm thấy kết quả nào khớp với từ khóa.</string>
+
+    <!-- Settings, Backup, About, Privacy -->
+    <string name="settings_title">Cài Đặt</string>
+    <string name="settings_appearance">Giao diện hiển thị</string>
+    <string name="settings_theme_label">Chế độ màu (Dark Mode)</string>
+    <string name="settings_theme_system">Theo hệ thống</string>
+    <string name="settings_theme_light">Luôn sáng</string>
+    <string name="settings_theme_dark">Luôn tối</string>
+    <string name="settings_font_label">Cỡ chữ toàn ứng dụng</string>
+    <string name="settings_font_small">Nhỏ</string>
+    <string name="settings_font_medium">Vừa (Mặc định)</string>
+    <string name="settings_font_large">Lớn (Dễ đọc ngoài trời)</string>
+    <string name="settings_data_section">Dữ liệu &amp; Sao lưu</string>
+    <string name="settings_backup_export">Sao lưu dữ liệu ra file JSON</string>
+    <string name="settings_backup_export_sub">Lưu toàn bộ sổ sách lên thiết bị qua Storage Access Framework</string>
+    <string name="settings_backup_import">Phục hồi dữ liệu từ file JSON</string>
+    <string name="settings_backup_import_sub">Khôi phục đàn trăn, chuồng, kho và thu chi từ bản sao lưu</string>
+    <string name="settings_reset_all">Xóa toàn bộ dữ liệu</string>
+    <string name="settings_reset_all_sub">Đặt lại ứng dụng về trạng thái trống ban đầu</string>
+    <string name="settings_reset_step1_title">Cảnh báo xóa toàn bộ dữ liệu</string>
+    <string name="settings_reset_step1_msg">Tất cả hồ sơ đàn trăn, chuồng nuôi, ổ trứng, kho vật tư và sổ thu chi sẽ bị xóa vĩnh viễn. Bạn nên sao lưu JSON trước khi tiếp tục.</string>
+    <string name="settings_reset_step2_title">Xác nhận lần cuối</string>
+    <string name="settings_reset_step2_msg">Nhập chính xác chữ \"XÓA\" vào ô bên dưới để xác nhận xóa toàn bộ dữ liệu.</string>
+    <string name="settings_reset_keyword">XÓA</string>
+    <string name="settings_reset_done">Đã xóa toàn bộ dữ liệu thành công</string>
+    <string name="settings_backup_progress">Đang xử lý sao lưu / phục hồi…</string>
+    <string name="settings_backup_success">Sao lưu file JSON thành công</string>
+    <string name="settings_restore_success">Phục hồi dữ liệu JSON thành công</string>
+    <string name="settings_backup_error">Không thể xử lý tệp sao lưu: %1$s</string>
+    <string name="settings_info_section">Thông tin ứng dụng</string>
+    <string name="settings_about">Giới thiệu TrănViệt</string>
+    <string name="settings_privacy">Chính sách bảo mật</string>
+
+    <!-- About Screen -->
+    <string name="about_title">Giới Thiệu Ứng Dụng</string>
+    <string name="about_description">TrănViệt là trợ lý quản lý trang trại nuôi trăn chuyên nghiệp hoạt động hoàn toàn ngoại tuyến. Ứng dụng hỗ trợ ghi chép 8 chi họ Trăn (Pythonidae), kiểm soát nhiệt-ẩm &amp; an toàn chốt khóa chuồng nuôi, quản lý sinh sản, kho mồi, sổ thu chi và thống kê tăng trưởng trực quan cho người nuôi tại Việt Nam.</string>
+    <string name="about_developer_label">Đơn vị phát triển</string>
+    <string name="about_developer_value">Nông Nghiệp Việt Studio</string>
+    <string name="about_offline_badge">100% Ngoại tuyến • Không thu thập dữ liệu • Không quảng cáo</string>
+
+    <!-- Privacy Policy Screen -->
+    <string name="privacy_title">Chính Sách Bảo Mật</string>
+    <string name="privacy_body">1. Cam kết không thu thập dữ liệu\nỨng dụng TrănViệt hoạt động hoàn toàn ngoại tuyến (offline) trên thiết bị của bạn. Chúng tôi KHÔNG thu thập, lưu trữ, truyền tải hay chia sẻ bất kỳ thông tin cá nhân, vị trí, danh bạ hay dữ liệu trang trại nào của bạn lên máy chủ bên ngoài.\n\n2. Lưu trữ dữ liệu cục bộ\nMọi dữ liệu bạn nhập (hồ sơ đàn trăn, chuồng nuôi, ổ trứng, kho vật tư, sổ thu chi, lịch chăm sóc) đều được lưu an toàn trong cơ sở dữ liệu nội bộ (Room SQLite) trên chính điện thoại của bạn.\n\n3. Quyền truy cập thiết bị\nTrănViệt không yêu cầu quyền Internet, không yêu cầu quyền vị trí, không yêu cầu camera, micro hay quyền đọc bộ nhớ truyền thống. Tính năng Sao lưu &amp; Phục hồi JSON sử dụng Storage Access Framework (SAF) chuẩn của Android, chỉ truy cập đúng tệp tin do chính bạn chọn.\n\n4. Không quảng cáo và không SDK theo dõi\nỨng dụng không tích hợp bất kỳ mã quảng cáo, mã phân tích hành vi (Analytics) hay công cụ theo dõi bên thứ ba nào.\n\n5. Quyền kiểm soát dữ liệu của người dùng\nBạn có toàn quyền xuất bản sao lưu JSON bất cứ lúc nào hoặc xóa vĩnh viễn toàn bộ dữ liệu ngay trong mục Cài Đặt → Xóa toàn bộ dữ liệu.\n\n6. Liên hệ hỗ trợ\nMọi góp ý hoặc câu hỏi về quyền riêng tư, vui lòng liên hệ: hotro@nongnghiepviet.vn</string>
+</resources>
+
