@@ -1,8 +1,7 @@
 # CHÍNH SÁCH BẢO MẬT — TrănViệt (PRIVACY POLICY)
 
-**Hiệu lực từ ngày**: 17/12/2026  
-**Ứng dụng**: TrănViệt — Quản Lý Nuôi Trăn (`com.nongnghiepviet.tranviet`)  
-**Đơn vị phát triển**: Nông Nghiệp Việt Studio
+**Hiệu lực từ ngày**: 30/12/2026  
+**Ứng dụng**: TrănViệt — Quản Lý Nuôi Trăn (`com.nongnghiepviet.tranviet`)
 
 ---
 
@@ -10,7 +9,7 @@
 Ứng dụng **TrănViệt** được thiết kế hoạt động **100% ngoại tuyến (offline-first)**. Chúng tôi **KHÔNG** thu thập, lưu trữ trên máy chủ từ xa, bán, trao đổi hay chia sẻ bất kỳ dữ liệu cá nhân, dữ liệu trang trại hay thông tin định danh nào của người dùng cho bất kỳ bên thứ ba nào.
 
 ## 2. Lưu trữ dữ liệu cục bộ
-Tất cả thông tin bạn tạo ra trong ứng dụng — bao gồm hồ sơ đàn trăn, nhật ký sinh trưởng, chuồng nuôi, ổ trứng, kho vật tư, sổ thu – chi, lịch chăm sóc và tùy chọn giao diện — chỉ được lưu trữ cục bộ trong bộ nhớ riêng của ứng dụng (Room SQLite & DataStore) trên chính thiết bị Android của bạn.
+Tất cả thông tin bạn tạo ra trong ứng dụng — bao gồm hồ sơ đàn trăn, nhật ký sinh trưởng, chuồng nuôi, ổ trứng, kho vật tư, sổ thu – chi, lịch chăm sóc và tùy chọn giao diện — chỉ được lưu trữ cục bộ trong bộ nhớ riêng của ứng dụng (Room SQLite & DataStore) trên chính thiết bị Android của bạn và đã tắt sao lưu tự động lên đám mây (`allowBackup=false`).
 
 ## 3. Quyền truy cập hệ thống
 - TrănViệt **không yêu cầu quyền truy cập Internet**, **không yêu cầu quyền vị trí**, **không yêu cầu camera, micro, danh bạ, tin nhắn** và **không sử dụng quyền `SCHEDULE_EXACT_ALARM`**.
@@ -26,8 +25,7 @@ Bạn toàn quyền kiểm soát dữ liệu của mình:
 - Xóa vĩnh viễn toàn bộ cơ sở dữ liệu ngay lập tức tại **Cài Đặt → Xóa toàn bộ dữ liệu** hoặc bằng cách gỡ cài đặt ứng dụng.
 
 ## 6. Liên hệ
-Nếu có bất kỳ câu hỏi nào liên quan đến chính sách bảo mật này, vui lòng liên hệ:  
-- Email: `hotro@nongnghiepviet.vn`
+Nếu có bất kỳ câu hỏi nào liên quan đến chính sách bảo mật này, vui lòng liên hệ qua mục **Hỗ trợ ứng dụng (App Support)** trên trang Google Play của ứng dụng **TrănViệt**.
 
 ---
 

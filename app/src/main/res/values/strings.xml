@@ -54,7 +54,7 @@
     <string name="nav_home">Tổng quan</string>
     <string name="nav_pythons">Đàn trăn</string>
     <string name="nav_schedule">Lịch</string>
-    <string name="nav_operations">Kho &amp; Thu chi</string>
+    <string name="nav_operations">Kho – Quỹ</string>
     <string name="nav_statistics">Thống kê</string>
 
     <!-- Onboarding -->
@@ -165,7 +165,7 @@
     <string name="breeding_search_hint">Tìm theo mã ổ, trăn bố/mẹ…</string>
     <string name="breeding_empty_title">Chưa có ổ trứng nào</string>
     <string name="breeding_empty_sub">Nhấn + để theo dõi phối giống, số trứng thụ tinh và ngày nở dự kiến.</string>
-    <string name="breeding_field_code">Mã ổ (vd: OT-2026-01) *</string>
+    <string name="breeding_field_code">Mã ổ (vd: OT–2026–01) *</string>
     <string name="breeding_field_male">Trăn đực (Bố) *</string>
     <string name="breeding_field_female">Trăn cái (Mẹ) *</string>
     <string name="breeding_field_mating_date">Ngày phối giống</string>
@@ -194,6 +194,8 @@
     <string name="encyclopedia_record_retic">Trăn gấm (Python / Malayopython reticulatus): Loài trăn dài nhất thế giới còn tồn tại, ghi nhận dài tới ~10 mét (một số nguồn báo cáo cá thể tới 15 mét).</string>
     <string name="encyclopedia_record_scrub">Trăn bụi (Morelia / Simalia amethistina — Scrub Python): Loài không có nọc độc có thể vượt quá 8,5 mét, thuộc nhóm trăn lớn nhất thế giới.</string>
     <string name="encyclopedia_record_titanoboa">Titanoboa (đã tuyệt chủng): Loài rắn/trăn khổng lồ tiền sử được phát hiện qua hóa thạch, ước tính dài hơn 14 mét và nặng khoảng 1,1 tấn.</string>
+    <string name="encyclopedia_compliance_title">Lưu ý tuân thủ pháp luật chăn nuôi</string>
+    <string name="encyclopedia_compliance_body">TrănViệt chỉ là sổ tay ghi chép chăm sóc và an toàn sinh học hoạt động hoàn toàn ngoại tuyến, phục vụ các cơ sở chăn nuôi được cấp phép hợp pháp tuân thủ quy định kiểm lâm và Công ước CITES. Ứng dụng không cung cấp chức năng mua bán hay môi giới động vật.</string>
 
     <!-- Inventory Module -->
     <string name="inventory_title">Kho Mồi &amp; Vật Tư</string>
@@ -234,7 +236,7 @@
     <string name="finance_field_category">Danh mục</string>
     <string name="finance_field_date">Ngày giao dịch</string>
     <string name="finance_empty_title">Chưa có giao dịch thu chi</string>
-    <string name="finance_empty_sub">Nhấn + để ghi nhận chi phí mua mồi, điện sưởi hoặc doanh thu bán trăn.</string>
+    <string name="finance_empty_sub">Nhấn + để ghi nhận chi phí mua mồi, điện sưởi hoặc khoản thu trang trại hợp pháp.</string>
     <string name="finance_chart_title">Thu – Chi theo tháng trong năm (triệu đ)</string>
     <string name="tab_inventory">Kho vật tư</string>
     <string name="tab_finance">Sổ thu – chi</string>
@@ -311,13 +313,13 @@
 
     <!-- About Screen -->
     <string name="about_title">Giới Thiệu Ứng Dụng</string>
-    <string name="about_description">TrănViệt là trợ lý quản lý trang trại nuôi trăn chuyên nghiệp hoạt động hoàn toàn ngoại tuyến. Ứng dụng hỗ trợ ghi chép 8 chi họ Trăn (Pythonidae), kiểm soát nhiệt-ẩm &amp; an toàn chốt khóa chuồng nuôi, quản lý sinh sản, kho mồi, sổ thu chi và thống kê tăng trưởng trực quan cho người nuôi tại Việt Nam.</string>
-    <string name="about_developer_label">Đơn vị phát triển</string>
-    <string name="about_developer_value">Nông Nghiệp Việt Studio</string>
+    <string name="about_description">TrănViệt là sổ tay số quản lý chăn nuôi trăn hợp pháp hoạt động hoàn toàn ngoại tuyến. Ứng dụng hỗ trợ ghi chép 8 chi họ Trăn (Pythonidae), kiểm soát nhiệt – ẩm &amp; an toàn chốt khóa chuồng nuôi, theo dõi ấp trứng, kho mồi, sổ thu chi và thống kê tăng trưởng trực quan cho các cơ sở được cấp phép tại Việt Nam.</string>
+    <string name="about_developer_label">Kênh hỗ trợ phát hành</string>
+    <string name="about_developer_value">Hỗ trợ trực tiếp qua trang ứng dụng trên Google Play Store</string>
     <string name="about_offline_badge">100% Ngoại tuyến • Không thu thập dữ liệu • Không quảng cáo</string>
 
     <!-- Privacy Policy Screen -->
     <string name="privacy_title">Chính Sách Bảo Mật</string>
-    <string name="privacy_body">1. Cam kết không thu thập dữ liệu\nỨng dụng TrănViệt hoạt động hoàn toàn ngoại tuyến (offline) trên thiết bị của bạn. Chúng tôi KHÔNG thu thập, lưu trữ, truyền tải hay chia sẻ bất kỳ thông tin cá nhân, vị trí, danh bạ hay dữ liệu trang trại nào của bạn lên máy chủ bên ngoài.\n\n2. Lưu trữ dữ liệu cục bộ\nMọi dữ liệu bạn nhập (hồ sơ đàn trăn, chuồng nuôi, ổ trứng, kho vật tư, sổ thu chi, lịch chăm sóc) đều được lưu an toàn trong cơ sở dữ liệu nội bộ (Room SQLite) trên chính điện thoại của bạn.\n\n3. Quyền truy cập thiết bị\nTrănViệt không yêu cầu quyền Internet, không yêu cầu quyền vị trí, không yêu cầu camera, micro hay quyền đọc bộ nhớ truyền thống. Tính năng Sao lưu &amp; Phục hồi JSON sử dụng Storage Access Framework (SAF) chuẩn của Android, chỉ truy cập đúng tệp tin do chính bạn chọn.\n\n4. Không quảng cáo và không SDK theo dõi\nỨng dụng không tích hợp bất kỳ mã quảng cáo, mã phân tích hành vi (Analytics) hay công cụ theo dõi bên thứ ba nào.\n\n5. Quyền kiểm soát dữ liệu của người dùng\nBạn có toàn quyền xuất bản sao lưu JSON bất cứ lúc nào hoặc xóa vĩnh viễn toàn bộ dữ liệu ngay trong mục Cài Đặt → Xóa toàn bộ dữ liệu.\n\n6. Liên hệ hỗ trợ\nMọi góp ý hoặc câu hỏi về quyền riêng tư, vui lòng liên hệ: hotro@nongnghiepviet.vn</string>
+    <string name="privacy_body">1. Cam kết không thu thập dữ liệu\nỨng dụng TrănViệt hoạt động hoàn toàn ngoại tuyến (offline) trên thiết bị của bạn. Chúng tôi KHÔNG thu thập, lưu trữ, truyền tải hay chia sẻ bất kỳ thông tin cá nhân, vị trí, danh bạ hay dữ liệu trang trại nào của bạn lên máy chủ bên ngoài.\n\n2. Lưu trữ dữ liệu cục bộ\nMọi dữ liệu bạn nhập (hồ sơ đàn trăn, chuồng nuôi, ổ trứng, kho vật tư, sổ thu chi, lịch chăm sóc) đều được lưu an toàn trong cơ sở dữ liệu nội bộ (Room SQLite) trên chính điện thoại của bạn và không sao lưu lên đám mây.\n\n3. Quyền truy cập thiết bị\nTrănViệt không yêu cầu quyền Internet, không yêu cầu quyền vị trí, không yêu cầu camera, micro hay quyền đọc bộ nhớ truyền thống. Tính năng Sao lưu &amp; Phục hồi JSON sử dụng Storage Access Framework (SAF) chuẩn của Android, chỉ truy cập đúng tệp tin do chính bạn chọn.\n\n4. Không quảng cáo và không SDK theo dõi\nỨng dụng không tích hợp bất kỳ mã quảng cáo, mã phân tích hành vi (Analytics) hay công cụ theo dõi bên thứ ba nào.\n\n5. Quyền kiểm soát dữ liệu của người dùng\nBạn có toàn quyền xuất bản sao lưu JSON bất cứ lúc nào hoặc xóa vĩnh viễn toàn bộ dữ liệu ngay trong mục Cài Đặt → Xóa toàn bộ dữ liệu.\n\n6. Liên hệ hỗ trợ\nMọi góp ý hoặc câu hỏi về quyền riêng tư, vui lòng liên hệ qua mục Hỗ trợ ứng dụng (App Support) trên trang Google Play của TrănViệt.</string>
 </resources>
 

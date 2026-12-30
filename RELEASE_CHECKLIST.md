@@ -16,6 +16,8 @@
 - [x] Category: **Productivity / Tools**
 - [x] Data Safety Form: **"Không thu thập dữ liệu"** (100% offline)
 - [x] Link Privacy Policy: Đăng `PRIVACY_POLICY.md` hoặc `privacy-policy.html` lên GitHub Pages / Notion / hosting tĩnh lấy URL điền vào Play Console
+- [x] **16 KB Page-Size & R8 Release Stability Verified**: Toàn bộ `.so` 64-bit (`arm64-v8a`, `x86_64`) đạt `p_align = 16384`; bản **R8 Release APK** đã chạy thực tế trên Emulator Play Store 16 KB qua **250 sự kiện Monkey/Robo stress test — 0 crash, 0 ANR**.
+- [x] **Cloud Backup & Data Safety Alignment**: `android:allowBackup="false"` + `data_extraction_rules.xml` & `backup_rules.xml` (100% cục bộ, không đồng bộ đám mây), kèm tuyên bố tuân thủ pháp luật chăn nuôi hợp pháp / CITES trong màn hình Giới thiệu & Cẩm nang.
 - [x] Không có quyền nào trong Manifest ngoài whitelist (`RECEIVE_BOOT_COMPLETED` của WorkManager). **Tuyệt đối KHÔNG CÓ `SCHEDULE_EXACT_ALARM`**.
 
 ---

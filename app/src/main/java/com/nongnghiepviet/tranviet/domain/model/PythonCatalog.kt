@@ -131,7 +131,7 @@ object PythonCatalog {
         "Sắp lột xác",
         "Đang mang thai",
         "Cần theo dõi",
-        "Đã xuất bán"
+        "Đã xuất chuồng"
     )
 
     val genders: List<String> = listOf("Đực", "Cái", "Chưa rõ")
@@ -188,8 +188,8 @@ object PythonCatalog {
     val financeTypes: List<String> = listOf("Thu", "Chi")
 
     val financeIncomeCategories: List<String> = listOf(
-        "Bán trăn giống",
-        "Bán trăn thương phẩm",
+        "Xuất chuồng hợp pháp (giống)",
+        "Xuất chuồng hợp pháp (thương phẩm)",
         "Thu khác"
     )
 
